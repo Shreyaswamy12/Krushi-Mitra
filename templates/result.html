@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KrushiMitra - Results</title>
+</head>
+<body>
+    <h1>Detection Results</h1>
+
+    {% if detections %}
+        <ul>
+            {% for det in detections %}
+                <li>{{ det }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No pests detected.</p>
+    {% endif %}
+
+    <h2>Annotated Image:</h2>
+    <img src="/{{ image_url }}" alt="Detection Result" style="max-width:600px; border:1px solid #ccc;">
+
+    <br><br>
+    <a href="/upload">Try another</a>
+</body>
+</html>

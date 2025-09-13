@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Model files
+model/
+
+# YOLO output & uploads
+uploads/
+runs/
+
+# Python cache files
+__pycache__/
+*.pyc
